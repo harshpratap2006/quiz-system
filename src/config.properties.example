@@ -1,0 +1,6 @@
+# Database Configuration
+# Copy this file as 'config.properties' and fill in your MySQL credentials.
+
+db.url=jdbc:mysql://localhost:3306/quiz_system
+db.user=your_username
+db.password=your_password
